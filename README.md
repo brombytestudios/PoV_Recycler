@@ -1,0 +1,59 @@
+# PoV Recycler
+
+Unofficial add-on for **Path of Valheiman 6.0.16**, also tested with **7.0.2 (beta)**: a buildable Recycler station. Put items in, pick a mode, and it salvages or disenchants them one by one with PoV's own salvage and disenchant rules.
+
+## Features
+
+- A station with 48 slots (8 × 6).
+- Two modes:
+  - **Salvage**: PoV's salvage (part of the recipe materials, upgrades, profession bonuses).
+  - **Disenchant**: PoV's disenchant (Azurite Dust by affix tier; unique and legendary items give Divine Azurite Dust).
+- Press Recycle and it works through the contents with a progress bar (0.5 s per item by default). Stop at any time.
+- Results go back into the recycler. If it is full they go into your inventory, otherwise onto the ground in front of it.
+- Asks before it recycles unique, legendary, divine-enchanted or mirrored items and items with sigils in their sockets.
+- Works without PoV's usual station requirement. Ward access works like a chest.
+- Own model; its gears turn while it works, visible to everyone. With SeneaL UI the control bar uses SeneaL's look.
+- Build with the Hammer (Crafting): 10 Iron and 10 Fine Wood, near a Forge.
+
+## Installation
+
+Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plugins/Valheim_Senfdeckel-PoV_Recycler/`.
+
+**Install on the server and on every player, same version.** Jötunn checks this when you connect.
+
+## Configuration
+
+`BepInEx/config/senfdeckel.povrecycler.cfg` (the descriptions in the file are in German for now):
+
+| Section | Setting | Default | Meaning |
+|---|---|---|---|
+| Model | Style | Custom | `Custom` = own model, `Chest` = simple chest look |
+| Model | Normal maps | true | Detail normal maps on the model |
+| Recycler | Seconds per item | 0.5 | Time per item (0.1 to 5) |
+
+## Compatibility
+
+- Requires Path of Valheiman 6.0.16 and Jötunn.
+- **Path of Valheiman 7.0.2 (beta): tested in game.** PoV 7 is not on Hexium yet, so the dependency still points to 6.0.16; if you play the beta, install PoV 7 yourself.
+- Optional: SeneaL UI (look of the control bar). With MultiUserChest the recycler behaves like a normal chest.
+- **Do not remove the mod while recyclers are built.** They become invisible together with their contents.
+
+## Credits
+
+- [Path of Valheiman](https://valheim.hexium.gg/mods/treextr/PathOfValheiman) by treextr. This is an **unofficial add-on**, not affiliated with or endorsed by treextr. It ships no Path of Valheiman code or graphics and hooks into PoV at runtime.
+- Icons and models are original work, rendered with the author's own tools.
+
+## Download
+
+Releases are on Hexium: https://valheim.hexium.gg/mods/Valheim_Senfdeckel/PoV_Recycler
+
+## Building
+
+C# 5, compiled with `csc` from .NET Framework 4 by the `Build-*.ps1` script in this repository. The script expects a
+local Valheim dedicated server with BepInEx (and Path of Valheiman where needed) in a `server` folder next to the
+`Tools` folder this project came from; adjust the paths to build elsewhere. Offline tests, where present, are in `test/`.
+
+## License
+
+All rights reserved. The source is published for reading and reference; no permission is granted to copy, modify or
+redistribute it. See `LICENSE`.
