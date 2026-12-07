@@ -4,7 +4,7 @@
 
 > **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
 
-Unofficial add-on for **Path of Valheiman 6.0.16**, also runs with **7.0.2 and 7.2.1 (beta)**: a buildable Recycler station. Put items in, pick a mode, and it salvages or disenchants them one by one with PoV's own salvage and disenchant rules.
+Unofficial add-on for **Path of Valheiman 6.0.16**, also runs with **7.0.2, 7.2.1 and 7.3.0 (beta)**: a buildable Recycler station. Put items in, pick a mode, and it salvages or disenchants them one by one with PoV's own salvage and disenchant rules.
 
 ## Features
 
@@ -38,7 +38,7 @@ Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plug
 ## Compatibility
 
 - Requires Path of Valheiman 6.0.16 and Jötunn.
-- **Path of Valheiman 7 (beta):** tested in game with 7.0.2, and in use on our server with 7.2.1 since 2026-12-07. PoV 7 is not on Hexium yet, so the dependency still points to 6.0.16; if you play the beta, install PoV 7 yourself.
+- **Path of Valheiman 7 (beta):** tested in game with 7.0.2, in use on our server with 7.2.1 (2026-12-07) and, since the evening of 2026-12-07, with 7.3.0. The PoV code the Recycler uses is unchanged in 7.3.0. PoV 7 is not on Hexium yet, so the dependency still points to 6.0.16; if you play the beta, install PoV 7 yourself.
 - Optional: SeneaL UI (look of the control bar). With MultiUserChest installed, the recycler stays a single-user container: one player at a time.
 - **Do not remove the mod while recyclers are built.** They become invisible together with their contents.
 
