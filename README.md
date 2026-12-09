@@ -4,7 +4,7 @@
 
 > **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
 
-Unofficial add-on for **Path of Valheiman 6.0.16**, also runs with **7.0.2, 7.2.1 and 7.3.0 (beta)**: a buildable Recycler station. Put items in, pick a mode, and it salvages or disenchants them one by one with PoV's own salvage and disenchant rules.
+Unofficial add-on for **Path of Valheiman 7** (in use with **7.5.1**): a buildable Recycler station. Put items in, pick a mode, and it salvages or disenchants them one by one with PoV's own salvage and disenchant rules.
 
 ## Features
 
@@ -37,8 +37,9 @@ Install with a mod manager (for example Gale), or put the DLL into `BepInEx/plug
 
 ## Compatibility
 
-- Requires Path of Valheiman 6.0.16 and Jötunn.
-- **Path of Valheiman 7 (beta):** tested in game with 7.0.2, in use on our server with 7.2.1 (2026-12-07) and, since the evening of 2026-12-07, with 7.3.0. The PoV code the Recycler uses is unchanged in 7.3.0. PoV 7 is not on Hexium yet, so the dependency still points to 6.0.16; if you play the beta, install PoV 7 yourself.
+- Requires Path of Valheiman 7 and Jötunn. PoV 7 is not on Hexium yet, so this package lists only Jötunn: install PoV 7 yourself. PoV 6 is no longer supported; older versions listed PoV 6.0.16 as a dependency.
+- **Path of Valheiman 7:** tested in game with 7.0.2, in use on our server with 7.2.1 and 7.3.0 (from 2026-12-07) and, since 2026-12-09 (our Version 3.0.0), with **7.5.1**. Before that, a free test under 7.5.1 with one player (about 17 minutes) loaded 77 plugins on the server and 101 on the client, none failed, and the logs had no error lines from this mod. Read from the IL, every PoV place the Recycler uses is still there in 7.5.0 and 7.5.1.
+- 1.2.1 is the same code as 1.2.0; only the version number changed (compared in the IL). Everything above was run with 1.2.0.
 - Optional: SeneaL UI (look of the control bar). With MultiUserChest installed, the recycler stays a single-user container: one player at a time.
 - **Do not remove the mod while recyclers are built.** They become invisible together with their contents.
 
